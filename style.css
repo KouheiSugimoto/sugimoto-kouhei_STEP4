@@ -4,6 +4,7 @@ body {
 }
 
 h1 {
+    background-color: #e6edf5;
     text-align: center;
 }
 
@@ -13,6 +14,7 @@ form {
     margin: 20px auto;
     padding: 20px;
     background-color: white;
+    text-align: left;
 }
 
 label {
@@ -28,6 +30,9 @@ select {
 }
 
 button {
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
     background-color: blue;
     color: white;
     border: none;
