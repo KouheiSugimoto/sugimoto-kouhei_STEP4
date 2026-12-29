@@ -30,6 +30,9 @@ select {
 }
 
 button {
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
     background-color: blue;
     color: white;
     border: none;
